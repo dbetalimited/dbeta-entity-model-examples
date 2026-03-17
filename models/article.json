@@ -1,0 +1,14 @@
+{
+  "type": "article",
+  "required": ["id", "title", "category", "author", "published"],
+  "fields": {
+    "id": "string",
+    "title": "string",
+    "category": "string",
+    "tags": "array",
+    "relatedServices": "array",
+    "author": "string",
+    "published": "date",
+    "url": "string"
+  }
+}

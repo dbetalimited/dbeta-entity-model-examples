@@ -1,0 +1,11 @@
+{
+  "type": "organisation",
+  "required": ["id", "name"],
+  "fields": {
+    "id": "string",
+    "name": "string",
+    "industry": "string",
+    "services": "array",
+    "website": "string"
+  }
+}

@@ -1,0 +1,12 @@
+[
+  {
+    "source": "case-study",
+    "target": "service",
+    "type": "uses"
+  },
+  {
+    "source": "organisation",
+    "target": "service",
+    "type": "offers"
+  }
+]

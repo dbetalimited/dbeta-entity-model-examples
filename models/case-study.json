@@ -1,0 +1,13 @@
+{
+  "type": "case-study",
+  "required": ["id", "title", "industry", "services"],
+  "fields": {
+    "id": "string",
+    "title": "string",
+    "industry": "string",
+    "services": "array",
+    "outcomes": "array",
+    "description": "string",
+    "url": "string"
+  }
+}

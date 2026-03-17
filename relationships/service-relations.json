@@ -1,0 +1,12 @@
+[
+  {
+    "source": "service",
+    "target": "service",
+    "type": "related"
+  },
+  {
+    "source": "service",
+    "target": "service",
+    "type": "depends_on"
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "type": "service",
+  "required": ["id", "name", "description", "category", "url"],
+  "fields": {
+    "id": "string",
+    "name": "string",
+    "description": "string",
+    "category": "string",
+    "tags": "array",
+    "related": "array",
+    "dependencies": "array",
+    "url": "string",
+    "lastUpdated": "date"
+  }
+}
